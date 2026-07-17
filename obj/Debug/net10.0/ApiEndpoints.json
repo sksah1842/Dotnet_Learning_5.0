@@ -1,7 +1,7 @@
 [
   {
     "ContainingType": "WebAPI.Controllers.StudentController",
-    "Method": "Get",
+    "Method": "GetAllStudents",
     "RelativePath": "api/Student",
     "HttpMethod": "GET",
     "IsController": true,
@@ -23,37 +23,37 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": [
-      {
-        "Type": "System.String",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
   },
   {
     "ContainingType": "WebAPI.Controllers.StudentController",
-    "Method": "Welcome",
-    "RelativePath": "api/Student/welcome",
+    "Method": "GetCollege",
+    "RelativePath": "api/Student/college",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.String",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebAPI.Controllers.StudentController",
+    "Method": "GetCourse",
+    "RelativePath": "api/Student/course",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebAPI.Controllers.StudentController",
+    "Method": "GetName",
+    "RelativePath": "api/Student/name",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   },
   {
     "ContainingType": "WebAPI.Controllers.WeatherForecastController",
